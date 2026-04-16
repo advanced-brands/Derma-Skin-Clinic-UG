@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Derma Skin Clinic Uganda🇺🇬</title>
+<link rel="icon" type="image/png" href="images/LOGO.jpeg">
+<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Derma Skin Clinic Uganda🇺🇬</h1>
+        <p>Dermatologists|Effective Skincare Products</p>
+        
+        <p>📍 Ntinda Complex, Kampala,Uganda🇺🇬</p>
+        <p>+256 750-606061</p>
+        <button onclick="scrollToProducts()">Shop PRODUCTS</button>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+    <h2>PRODUCTS</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="images/ACNE CLEANSER.PNG">
+            <h3>ACNE CLEANSER</h3>
+            <p>FOR TREATING ACNE</p>
+            <span>70,000/=UGX</span>
+            <button onclick="addToCart('ACNE CLEANSER',70000)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="images/COLLAGEN PEPTIDES.PNG">
+            <h3>COLLAGEN PEPTIDES</h3>
+            <p>FOR TREATING SKIN CONDITIONS</p>
+            <span>250,000/=UGX</span>
+            <button onclick="addToCart('COLLAGEN PEPTIDES',250000)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="images/BODY GLOW OIL.jfif">
+            <h3>BODY GLOW OIL</h3>
+            <p>FOR TREATING DARK CIRCLES AND SPOTS</p>
+            <span>78,000/=UGX</span>
+            <button onclick="addToCart('BODY GLOW OIL',78000)">Add</button>
+        </div>
+
+        <div class="card">
+            <img src="images/VITAMIN C LOTION.jfif">
+            <h3>VITAMIN C LOTION</h3>
+            <p>FOR OILY AND ACNE-PRONE SKIN</p>
+            <span>89,000/=UGX</span>
+            <button onclick="addToCart('VITAMIN C LOTION',89000)">Add</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- CART BAR -->
+<div class="cart-bar">
+    <div>
+        🛒 <span id="count">0</span> items
+    </div>
+    <div>
+        Total: UGX <span id="total">0</span>
+    </div>
+    <button onclick="checkout()">Order Now</button>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <h3>
+Derma Skin Clinic Uganda🇺🇬</h3>
+    
+    <p>📞 +256 750-606061</p>
+    <p>© 2026 Derma Skin Clinic Uganda🇺🇬. All rights reserved.</p>
+    <a href="https://advanced-brands.github.io/Portfolio/" class="footer-brand-logo" target="_blank"><img src="images/AB logo.png" alt="Advanced Brands"></a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
